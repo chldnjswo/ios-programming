@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="ImageView" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="PbU-9B-UEe">
+                                <rect key="frame" x="31" y="118" width="328" height="236"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vB4-oC-Kgp">
+                                <rect key="frame" x="44" y="443" width="75" height="34"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Button"/>
+                                <connections>
+                                    <action selector="btnResize:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Rfd-aZ-2Wm"/>
+                                </connections>
+                            </button>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sa6-pI-bRp">
+                                <rect key="frame" x="249" y="445" width="61" height="28"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="28" id="sRG-cF-Ec2"/>
+                                </constraints>
+                                <connections>
+                                    <action selector="switchOnOff:" destination="BYZ-38-t0r" eventType="valueChanged" id="b5S-r3-hLm"/>
+                                </connections>
+                            </switch>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="sa6-pI-bRp" secondAttribute="trailing" constant="83" id="5pw-2e-NTx"/>
+                            <constraint firstItem="vB4-oC-Kgp" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="44" id="F57-wc-4vJ"/>
+                            <constraint firstItem="vB4-oC-Kgp" firstAttribute="centerY" secondItem="sa6-pI-bRp" secondAttribute="centerY" id="Fbc-du-CVJ"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="PbU-9B-UEe" secondAttribute="trailing" constant="34" id="GzW-If-ldh"/>
+                            <constraint firstItem="PbU-9B-UEe" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="SXi-Nm-Ryy"/>
+                            <constraint firstItem="PbU-9B-UEe" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="31" id="i9I-Gz-2NB"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="vB4-oC-Kgp" secondAttribute="bottom" constant="307" id="sjt-KF-KsT"/>
+                            <constraint firstItem="vB4-oC-Kgp" firstAttribute="top" secondItem="PbU-9B-UEe" secondAttribute="bottom" constant="89" id="wN0-9g-e9w"/>
+                            <constraint firstItem="sa6-pI-bRp" firstAttribute="top" secondItem="PbU-9B-UEe" secondAttribute="bottom" constant="92" id="yvh-jL-lMZ"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="btnResize" destination="vB4-oC-Kgp" id="i4j-fE-j1q"/>
+                        <outlet property="imgView" destination="PbU-9B-UEe" id="O4m-Ck-WXx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="49.618320610687022" y="110.56338028169014"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
