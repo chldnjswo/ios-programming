@@ -1,0 +1,18 @@
+.DS_Store
+
+# Xcode user-specific files
+**/xcuserdata/
+**/*.xcuserstate
+**/*.xcscmblueprint
+
+# Build products
+**/DerivedData/
+**/build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage caches
+Pods/
+Carthage/Build/
